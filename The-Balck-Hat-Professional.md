@@ -1,4 +1,4 @@
-A live Demo can be found [here](https://stormy-stream-58155.herokuapp.com/)!
+A live demo can be found [here](https://stormy-stream-58155.herokuapp.com/)!
 
 For this challenge I decided to implement a 2-factor authentication, which you can find [here](https://github.com/LifeAdmin-cmd/FDE-Portfolio/tree/feature/google_auth) at the google_auth branch. With the Google Authentication it is possible to create One-Time Passwords (OTPs) which are required to log into the app. These passwords are recreated every 30 seconds (time based OTP / TOTP) and therefore almost unhackable as long as there is no access by a hacker to the device hosting the Authentication app. However since it's 2.factor authentication even if the OTP is captured by a hacker, the actual password is still required. The probably safest way of 2-factor authentication would be a password and a hardware key, but since I don't have one *yet* I couldn't test a implementation.
 
