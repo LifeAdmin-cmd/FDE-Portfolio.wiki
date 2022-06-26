@@ -1,0 +1,3 @@
+For this challenge I decided to implement a 2-factor authentication, which you can find [here](https://github.com/LifeAdmin-cmd/FDE-Portfolio/tree/feature/google_auth) at the google_auth branch. With the Google Authentication it is possible to create One-Time Passwords (OTPs) which are required to log into the app 
+
+To implement the feature I followed the following tutorial: https://dev.to/roxie/how-to-add-google-s-two-factor-authentication-to-a-laravel-8-application-4jjp
