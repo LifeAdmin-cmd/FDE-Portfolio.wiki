@@ -8,5 +8,17 @@ Now the migrations have to be updated to include the google auth key in them.
 ![Migration](https://i.ibb.co/prtwWK5/Screenshot-20220626-030336.png)
 
 
+After adding the key as a fillable to the modal and redefine the create method we set a new route group with the middleware "f2a" provided by pragmarx package added to the Kernels routeMiddleware and create a get route inside of it pointing to the custom register function in the RegisterController. After that we just create a index page for the 2FA in which the OTP is inputted and creating a route for it. Now the feature is basically implemented and can be tested:
+
+1. Register:
+![Register](https://i.ibb.co/dbQHc5r/Screenshot-20220626-031504.png)
+
+2. Register the Authenticator App with the created key
+![Auth Key](https://i.ibb.co/vvfVWtf/Screenshot-20220626-031649.png)
+
+3. Input your TOTP into the field and your're logged in
+![Input TOTP](https://i.ibb.co/JrfSQ2b/Screenshot-20220626-032158.png)
+![You're logged in!](https://i.ibb.co/xXPspq6/Screenshot-20220626-032308.png)
+
 
 To implement the feature I followed the following tutorial: https://dev.to/roxie/how-to-add-google-s-two-factor-authentication-to-a-laravel-8-application-4jjp
