@@ -21,4 +21,4 @@ After adding the key as a fillable to the modal and redefine the create method w
 ![You're logged in!](https://i.ibb.co/xXPspq6/Screenshot-20220626-032308.png)
 
 
-To implement the feature I followed the following tutorial: https://dev.to/roxie/how-to-add-google-s-two-factor-authentication-to-a-laravel-8-application-4jjp
+To implement the feature I followed the this guide: https://dev.to/roxie/how-to-add-google-s-two-factor-authentication-to-a-laravel-8-application-4jjp
